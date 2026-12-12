@@ -1,0 +1,8 @@
+# Portfolio V4 — deployment
+
+1. Back up your existing GitHub repository or create a separate test branch. Unzip the package and copy its contents into the existing repository root, preserving `.github/workflows` and other existing files. The package intentionally includes `index.html`, `work/` case studies, the original images and portrait, and the two revised PDFs.
+2. Open `index.html` in a browser from the extracted folder. The included case studies, Oliv prototype and images work locally. External project and social links require internet access. On GitHub Pages the original canonical repository and URLs remain unchanged.
+3. Review the new PDFs before publishing. The website uses the photo version as the main CV and offers a photo-free ATS-friendly version. The existing resume wording was condensed; no employer metrics were invented. The public Anarix case study remains NDA-safe. Review the resume for any details subject to NDA before uploading.
+4. Commit the files on your test branch and verify GitHub Pages before switching production. Keep your original GitHub Actions workflow intact.
+
+ATOM is a frontend design-system demonstration with sample data, not a production SaaS/PaaS or native Figma library. Mission Assurance, Canara, AJIO, RAMA and EOD are linked externally, since their source repositories were not supplied. Oliv's cover is a capture rendered from the supplied prototype code, not a downloaded original cover. The shared case CSS and JS were reconstructed from the pasted snippets; the Oliv case-study wrapper was rebuilt using the pasted content. The existing Anarix and color blindness case study content was retained.

@@ -101,3 +101,13 @@ footer a{text-decoration:none}footer a:hover{color:var(--fg)}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+/* V5: same menu as the home page */
+@font-face{font-family:'Instrument Sans';src:url(../assets/fonts/instrument.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Bricolage Grotesque';src:url(../assets/fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+.cs-nav{position:relative;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:0;padding:22px 40px}
+.cs-nav .brand{display:block;font:600 22px/1.2 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em}
+.cs-links{display:flex;align-items:center;gap:28px;font:600 17px/1.45 'Instrument Sans',sans-serif;white-space:nowrap}
+.cs-links>a:not(.cta){text-decoration:none;text-underline-offset:4px}.cs-links>a:not(.cta):hover{text-decoration:underline}
+.cs-nav .cta{font:600 15px/1.4 'Instrument Sans',sans-serif;border-radius:10px;padding:10px 16px}
+@media(max-width:700px){.cs-nav{padding:18px 20px}.cs-links{gap:14px;font-size:16px}.cs-links .about,.cs-nav .cta{display:none}.cs-nav .brand{font-size:20px}}

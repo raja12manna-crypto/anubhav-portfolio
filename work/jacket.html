@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Monsoon Shell, a jacket sewn in 3D — Anubhaveshwar Manna</title>
+<meta name="description" content="An interactive 3D storm jacket: seven flat pattern pieces, sewn and draped in cloth simulation. Turn it, recolour it and look at the details." />
+<meta name="theme-color" content="#0a0a0f" />
+<meta property="og:title" content="Monsoon Shell, a jacket sewn in 3D" />
+<meta property="og:description" content="An interactive 3D storm jacket: seven flat pattern pieces, sewn and draped in cloth simulation. Turn it, recolour it and look at the details." />
+<meta property="og:image" content="https://raja12manna-crypto.github.io/anubhav-portfolio/work/jacket-cover.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0f'/%3E%3Ctext x='9' y='42' font-family='Georgia,serif' font-size='30' fill='%23fff'%3EAM%3C/text%3E%3Ccircle cx='53' cy='40' r='4' fill='%236d5cff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="case.css" />
+<link rel="stylesheet" href="jacket/viewer.css" />
+<style>
+  .stagewrap{max-width:1360px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+  .stagewrap p{margin-top:14px;font-size:14px;color:var(--mute)}
+  .shots{display:grid;gap:22px 16px;margin-top:36px}.shots img{display:block;width:100%;height:auto;border-radius:14px}
+  .shots figcaption{margin-top:12px;font-size:14px;color:var(--mute)}.shots b{display:block;font-family:var(--serif);font-weight:400;font-size:1.25rem;line-height:1.3;color:var(--fg)}
+  .s4{grid-template-columns:repeat(4,1fr)}.s2{grid-template-columns:1fr 1fr}.s3{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:860px){.s4{grid-template-columns:1fr 1fr}.s2{grid-template-columns:1fr}}
+  @media(max-width:560px){.s3{grid-template-columns:1fr 1fr}.s3 figure:first-child{grid-column:1/-1}}
+  .pattern{overflow-x:auto;margin-top:32px}.pattern svg{display:block;width:100%;min-width:680px;height:auto}
+  .pc{fill:#5d7683}.il{fill:none;stroke:#fff;stroke-opacity:.75;stroke-width:4;stroke-dasharray:14 9}.pattern text{fill:var(--mute);font:500 27px Inter,sans-serif;text-anchor:middle}
+  .six{grid-template-columns:repeat(3,1fr)}@media(max-width:560px){.six{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav class="cs-nav" aria-label="Main">
+  <a class="brand" href="../" aria-label="Anubhav Manna, home">anubhav<i>✳</i></a>
+  <div class="cs-links"><a href="../#work">Work</a><a href="../visual-work.html">Visual</a><a class="about" href="../#journey">About</a><a href="../Anubhaveshwar_Manna_CV.pdf">Résumé</a><a class="cta" href="mailto:raja12manna@gmail.com?subject=About%20your%20design%20work">Talk to me</a></div>
+</nav>
+
+<main>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker rv">Case study · Digital garment · 2026</div>
+    <h1 class="rv">A storm jacket <em>sewn</em> in software.</h1>
+    <p class="lede rv">Monsoon Shell is a self-initiated concept. I wanted to see how close a digital garment could get to the real thing, and let anyone turn it around in a browser <b>before a single metre of cloth is cut</b>.</p>
+    <div class="meta rv">
+      <div><span>Type</span><b>Self-initiated concept</b></div>
+      <div><span>Year</span><b>2026</b></div>
+      <div><span>Tools</span><b>Claude, Blender, Three.js</b></div>
+      <div><span>Output</span><b>Interactive 3D, renders, pattern</b></div>
+    </div>
+    <div class="note rv">AI-assisted. I set the brief and direction, and Claude wrote the pattern, simulation and viewer code. It's a visual concept in one size and hasn't been sampled or fitted.</div>
+  </div>
+</header>
+
+<section id="viewer">
+  <div class="stagewrap">
+    <div class="jacket" data-jacket data-auto><img class="jacket-poster" src="jacket-cover.jpg" alt="Slate blue hooded storm jacket with dark yoke, cargo pockets and orange pulls" /></div>
+    <p>Drag to turn it. Use the buttons to jump to a detail or change the colour.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-num rv">01 · The idea</div>
+    <h2 class="sec rv">A flat drawing hides the hard parts.</h2>
+    <p class="body rv">A technical jacket is judged on things a sketch can't show: how the hood sits, where the fabric bunches, whether a print survives a fold. A physical sample shows them, but late, when changes are slow.</p>
+    <p class="body rv">So I picked a deliberately difficult piece, with a <b>three-panel hood, storm yoke, bellows pockets and elastic hem</b>, and built it the way a garment is really made: from flat pattern pieces.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-num rv">02 · How it's made</div>
+    <h2 class="sec rv">Cut, sew, drape, finish.</h2>
+    <p class="body rv">The folds aren't sculpted by hand. They come from cloth simulation, so the shape is a result of the pattern.</p>
+    <div class="shots s4">
+      <figure class="rv"><img src="jacket/step-1.jpg" width="900" height="1100" loading="lazy" alt="Stage 1: Seven flat panels are placed around an avatar." /><figcaption><b>Cut</b>Seven flat panels are placed around an avatar.</figcaption></figure>
+      <figure class="rv"><img src="jacket/step-2.jpg" width="900" height="1100" loading="lazy" alt="Stage 2: Matching edges are pulled together, seam by seam." /><figcaption><b>Sew</b>Matching edges are pulled together, seam by seam.</figcaption></figure>
+      <figure class="rv"><img src="jacket/step-3.jpg" width="900" height="1100" loading="lazy" alt="Stage 3: Gravity, elastic and friction settle the cloth into folds." /><figcaption><b>Drape</b>Gravity, elastic and friction settle the cloth into folds.</figcaption></figure>
+      <figure class="rv"><img src="jacket/step-4.jpg" width="900" height="1100" loading="lazy" alt="Stage 4: Pockets, zips, cords and stitches follow every fold." /><figcaption><b>Finish</b>Pockets, zips, cords and stitches follow every fold.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-num rv">03 · Details</div>
+    <h2 class="sec rv">6,349 stitches, each one modelled.</h2>
+    <div class="shots s2">
+      <figure class="rv"><img src="jacket/chest.jpg" width="1300" height="1040" loading="lazy" alt="Close-up: Storm yoke and front zip" /><figcaption><b>Storm yoke and front zip</b>A loose lower edge with twin topstitching, metal teeth, a chest zip pocket and a rubber patch.</figcaption></figure>
+      <figure class="rv"><img src="jacket/pocket.jpg" width="1300" height="1040" loading="lazy" alt="Close-up: Bellows cargo pocket" /><figcaption><b>Bellows cargo pocket</b>A folded gusset, a shaped flap, two snaps and a pull tab.</figcaption></figure>
+      <figure class="rv"><img src="jacket/hood.jpg" width="1300" height="1040" loading="lazy" alt="Close-up: Three-panel hood" /><figcaption><b>Three-panel hood</b>A contrast centre panel, bound opening, eyelets, drawcord and cord locks.</figcaption></figure>
+      <figure class="rv"><img src="jacket/print.jpg" width="1300" height="1040" loading="lazy" alt="Close-up: Back print" /><figcaption><b>Back print</b>Original storm contours, placed on the flat pattern so the print folds with the cloth.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-num rv">04 · Colourways</div>
+    <h2 class="sec rv">One build, three moods.</h2>
+    <p class="body rv">Each colourway changes the cloth, trims, thread and print together, so a new option takes a palette and not a new model.</p>
+    <div class="shots s3">
+      <figure class="rv"><img src="jacket/hero.jpg" width="1400" height="1750" loading="lazy" alt="Jacket in slate blue with orange accents" /><figcaption><b>Monsoon slate</b></figcaption></figure>
+      <figure class="rv"><img src="jacket/moss.jpg" width="1000" height="1250" loading="lazy" alt="Jacket in moss green with yellow accents" /><figcaption><b>Moss</b></figcaption></figure>
+      <figure class="rv"><img src="jacket/chalk.jpg" width="1000" height="1250" loading="lazy" alt="Jacket in chalk with blue accents" /><figcaption><b>Chalk</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-num rv">05 · Pattern</div>
+    <h2 class="sec rv">The pieces behind the folds.</h2>
+    <div class="pattern rv"><svg viewBox="0 0 2500 830" role="img" aria-label="Front, back, sleeve, hood side and hood centre pattern pieces, to scale"><path class="pc" d="M330 760L630 760L640 340L638 338L635 336L633 334L631 332L629 330L627 328L625 325L623 323L621 320L620 317L618 315L616 312L615 309L613 306L612 303L611 299L610 296L608 293L607 289L606 286L605 282L604 279L603 275L603 271L602 268L601 264L600 260L600 256L599 252L599 248L598 243L598 239L598 235L597 231L597 226L597 222L596 217L596 213L596 208L596 204L596 199L596 195L596 190L596 185L596 180L596 176L596 171L597 166L597 161L597 156L597 152L598 147L598 142L598 137L598 132L599 127L599 122L600 117L600 112L425 60L425 63L424 66L424 70L423 73L423 76L422 79L421 82L420 85L420 87L419 90L418 93L417 95L416 98L415 100L414 103L413 105L412 108L410 110L409 112L408 114L407 116L405 118L404 120L402 122L401 124L399 126L398 128L396 129L394 131L393 133L391 134L389 136L387 137L386 138L384 140L382 141L380 142L378 143L376 144L374 145L372 146L370 147L368 148L365 149L363 150L361 151L359 151L357 152L354 152L352 153L350 153L347 154L345 154L342 154L340 155L338 155L335 155L333 155L330 155L327 155L325 155L322 155L320 155L318 154L315 154L313 154L310 153L308 153L306 152L303 152L301 151L299 151L297 150L295 149L292 148L290 147L288 146L286 145L284 144L282 143L280 142L278 141L276 140L274 138L273 137L271 136L269 134L267 133L266 131L264 129L262 128L261 126L259 124L258 122L256 120L255 118L253 116L252 114L251 112L250 110L248 108L247 105L246 103L245 100L244 98L243 95L242 93L241 90L240 87L240 85L239 82L238 79L237 76L237 73L236 70L236 66L235 63L235 60L60 112L60 117L61 122L61 127L62 132L62 137L62 142L62 147L63 152L63 156L63 161L63 166L64 171L64 176L64 180L64 185L64 190L64 195L64 199L64 204L64 208L64 213L64 217L63 222L63 226L63 231L62 235L62 239L62 243L61 248L61 252L60 256L60 260L59 264L58 268L57 271L57 275L56 279L55 282L54 286L53 289L52 293L50 296L49 299L48 303L47 306L45 309L44 312L42 315L40 317L39 320L37 323L35 325L33 328L31 330L29 332L27 334L25 336L22 338L20 340L30 760Z"/><path class="il" d="M62 247L73 249L83 251L94 253L104 255L115 257L125 259L136 261L146 262L157 264L167 266L178 268L188 270L199 272L209 274L220 276L230 278L241 280L251 281L262 283L272 285L283 287L293 289L304 291L314 292L325 292L335 292L346 292L356 291L367 289L377 287L388 285L398 283L409 281L419 280L430 278L440 276L451 274L461 272L472 270L482 268L493 266L503 264L514 262L524 261L535 259L545 257L556 255L566 253L577 251L587 249L598 247"/><path class="il" d="M30 726L630 726"/><path class="il" d="M400 685L568 685L568 470L400 470L400 685"/><path class="il" d="M260 685L92 685L92 470L260 470L260 685"/><path class="il" d="M330 760L330 155"/><text x="330" y="808">Front ×1</text><path class="pc" d="M1000 760L1300 760L1310 340L1308 338L1305 336L1303 334L1301 332L1299 330L1297 328L1295 325L1293 323L1291 320L1290 317L1288 315L1286 312L1285 309L1283 306L1282 303L1281 299L1280 296L1278 293L1277 289L1276 286L1275 282L1274 279L1273 275L1273 271L1272 268L1271 264L1270 260L1270 256L1269 252L1269 248L1268 243L1268 239L1268 235L1267 231L1267 226L1267 222L1266 217L1266 213L1266 208L1266 204L1266 199L1266 195L1266 190L1266 185L1266 180L1266 176L1266 171L1267 166L1267 161L1267 156L1267 152L1268 147L1268 142L1268 137L1268 132L1269 127L1269 122L1270 117L1270 112L1095 60L1095 59L1094 59L1094 58L1093 58L1093 58L1092 58L1091 57L1090 57L1090 57L1089 57L1088 57L1087 57L1086 57L1085 58L1084 58L1083 58L1082 58L1080 59L1079 59L1078 59L1077 60L1075 60L1074 61L1072 61L1071 62L1069 62L1068 63L1066 64L1064 64L1063 65L1061 65L1059 66L1057 67L1056 67L1054 68L1052 69L1050 69L1048 70L1046 70L1044 71L1042 72L1040 72L1038 73L1035 73L1033 74L1031 74L1029 75L1027 75L1024 76L1022 76L1020 77L1017 77L1015 77L1012 77L1010 78L1008 78L1005 78L1003 78L1000 78L997 78L995 78L992 78L990 78L988 77L985 77L983 77L980 77L978 76L976 76L973 75L971 75L969 74L967 74L965 73L962 73L960 72L958 72L956 71L954 70L952 70L950 69L948 69L946 68L944 67L943 67L941 66L939 65L937 65L936 64L934 64L932 63L931 62L929 62L928 61L926 61L925 60L923 60L922 59L921 59L920 59L918 58L917 58L916 58L915 58L914 57L913 57L912 57L911 57L910 57L910 57L909 57L908 58L907 58L907 58L906 58L906 59L905 59L905 60L730 112L730 117L731 122L731 127L732 132L732 137L732 142L732 147L733 152L733 156L733 161L733 166L734 171L734 176L734 180L734 185L734 190L734 195L734 199L734 204L734 208L734 213L734 217L733 222L733 226L733 231L732 235L732 239L732 243L731 248L731 252L730 256L730 260L729 264L728 268L727 271L727 275L726 279L725 282L724 286L723 289L722 293L720 296L719 299L718 303L717 306L715 309L714 312L712 315L710 317L709 320L707 323L705 325L703 328L701 330L699 332L697 334L695 336L692 338L690 340L700 760Z"/><path class="il" d="M732 245L743 245L753 245L764 245L774 245L785 245L795 245L806 245L816 245L827 245L837 245L848 245L858 245L869 245L879 245L890 245L900 245L911 248L921 251L932 255L942 258L953 261L963 264L974 267L984 270L995 273L1005 273L1016 270L1026 267L1037 264L1047 261L1058 258L1068 255L1079 251L1089 248L1100 245L1110 245L1121 245L1131 245L1142 245L1152 245L1163 245L1173 245L1184 245L1194 245L1205 245L1215 245L1226 245L1236 245L1247 245L1257 245L1268 245"/><path class="il" d="M700 726L1300 726"/><text x="1000" y="808">Back ×1</text><path class="pc" d="M1620 760L1758 760L1850 205L1845 205L1841 204L1837 204L1832 203L1828 202L1824 201L1820 200L1816 199L1812 198L1808 196L1804 195L1800 193L1797 191L1793 189L1789 188L1786 186L1782 184L1778 181L1775 179L1771 177L1768 175L1764 173L1761 170L1758 168L1754 165L1751 163L1747 161L1744 158L1740 156L1737 153L1734 151L1730 148L1727 146L1723 144L1720 141L1716 139L1713 137L1709 134L1705 132L1702 130L1698 128L1694 126L1690 124L1686 122L1683 120L1679 119L1674 117L1670 116L1666 114L1662 113L1658 112L1653 111L1649 110L1644 109L1640 108L1635 108L1630 107L1625 107L1620 107L1615 107L1610 107L1605 108L1600 108L1596 109L1591 110L1587 111L1582 112L1578 113L1574 114L1570 116L1566 117L1561 119L1557 120L1554 122L1550 124L1546 126L1542 128L1538 130L1535 132L1531 134L1527 137L1524 139L1520 141L1517 144L1513 146L1510 148L1506 151L1503 153L1500 156L1496 158L1493 161L1489 163L1486 165L1482 168L1479 170L1476 173L1472 175L1469 177L1465 179L1462 181L1458 184L1454 186L1451 188L1447 189L1443 191L1440 193L1436 195L1432 196L1428 198L1424 199L1420 200L1416 201L1412 202L1408 203L1403 204L1399 204L1395 205L1390 205L1482 760Z"/><path class="il" d="M1474 717L1766 717"/><path class="il" d="M1665 710L1695 175"/><path class="il" d="M1515 565L1608 580L1624 475L1614 370L1510 380L1495 475L1515 565"/><text x="1620" y="808">Sleeve ×2</text><path class="pc" d="M1930 730L1933 731L1936 732L1939 733L1942 734L1946 735L1949 736L1952 737L1955 737L1959 738L1962 739L1965 739L1969 740L1972 740L1976 740L1979 741L1983 741L1986 741L1990 742L1993 742L1997 742L2000 742L2004 742L2007 742L2011 742L2014 742L2018 742L2022 742L2025 742L2029 741L2032 741L2036 741L2040 740L2043 740L2047 740L2051 739L2054 739L2058 738L2061 737L2065 737L2069 736L2072 736L2076 735L2080 734L2083 733L2087 732L2090 732L2094 731L2097 730L2101 729L2104 728L2108 727L2111 726L2115 725L2118 724L2122 723L2125 722L2128 720L2132 719L2135 718L2137 715L2138 711L2140 708L2141 704L2143 701L2145 698L2146 694L2148 691L2150 688L2152 685L2153 681L2155 678L2157 675L2159 672L2160 669L2162 665L2164 662L2166 659L2167 656L2169 653L2171 650L2172 646L2174 643L2176 640L2177 637L2179 634L2180 630L2182 627L2183 624L2185 621L2186 617L2188 614L2189 611L2190 607L2191 604L2192 600L2194 597L2195 594L2196 590L2196 586L2197 583L2198 579L2199 576L2199 572L2200 568L2200 564L2201 560L2201 557L2201 553L2201 549L2201 545L2201 540L2201 536L2201 532L2201 528L2200 523L2200 519L2199 515L2198 510L2197 505L2196 500L2195 495L2193 491L2192 486L2191 482L2189 477L2187 473L2185 469L2183 465L2181 461L2179 457L2177 453L2174 450L2172 446L2169 443L2167 440L2164 437L2161 434L2158 431L2154 428L2151 425L2148 422L2144 420L2141 417L2137 415L2133 413L2129 410L2125 408L2120 406L2116 404L2111 403L2107 401L2102 399L2097 398L2092 396L2087 395L2082 394L2076 392L2071 391L2065 390L2060 389L2054 388L2048 388L2042 387L2035 386L2029 386L2022 385L2016 385L2009 385L2002 384L1995 384L1988 384L1980 384L1973 384L1965 384L1958 384L1950 385L1942 385L1944 389L1945 394L1947 398L1948 402L1950 407L1951 411L1952 416L1953 420L1954 425L1956 429L1957 434L1957 438L1958 443L1959 448L1960 452L1961 457L1961 461L1962 466L1962 470L1963 475L1963 480L1963 484L1963 489L1964 493L1964 498L1964 503L1964 507L1964 512L1963 516L1963 521L1963 526L1963 530L1962 535L1962 539L1961 544L1961 548L1960 553L1959 557L1958 562L1958 566L1957 571L1956 575L1955 579L1954 584L1953 588L1951 592L1950 596L1949 601L1947 605L1946 609L1944 613L1943 617L1941 621L1939 625L1938 629L1936 633L1934 637L1932 641L1930 645Z"/><text x="2066" y="808">Hood side ×2</text><path class="pc" d="M2340 730L2407 730L2407 191L2340 191L2272 191L2272 730Z"/><text x="2340" y="808">Hood centre ×1</text></svg></div>
+    <div class="meta six rv">
+      <div><span>Chest</span><b>124 cm</b></div><div><span>Length</span><b>70 cm</b></div><div><span>Sleeve, cap to cuff</span><b>65 cm</b></div>
+      <div><span>Upper sleeve</span><b>46 cm</b></div><div><span>Cuff before elastic</span><b>28 cm</b></div><div><span>Hood centre panel</span><b>13.5 cm</b></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-num rv">06 · What's next</div>
+    <h2 class="sec rv">What it proves, and what it doesn't.</h2>
+    <p class="body rv">It shows that proportion, colour, print placement and trims can be reviewed in a browser, on a phone, with nothing to install.</p>
+    <p class="body rv">It doesn't prove fit. The pattern has <b>no seam allowance or size grading</b>, and the cloth settings aren't matched to a real fabric. The next step would be a sewn sample to compare against the simulation.</p>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <div class="kicker rv">Have a product to show?</div>
+    <h2 class="rv">Let's make something people can pick up and turn.</h2>
+    <div class="btn-row rv">
+      <a class="btn btn-primary" href="mailto:raja12manna@gmail.com?subject=About%20your%20design%20work">raja12manna@gmail.com →</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/anubhav-manna-069419177" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="next rv">
+      <a href="../visual-work.html"><span>Also see</span><b>Visual work: posters, packaging and brand</b></a>
+      <a href="oliv.html"><span>Next case study</span><b>Oliv Coach — an AI rubric builder</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><span>© 2026 Anubhaveshwar Manna</span><a href="../">Back to portfolio ↑</a></footer>
+<script src="case.js"></script>
+<script type="module" src="jacket/viewer.js"></script>
+</body>
+</html>

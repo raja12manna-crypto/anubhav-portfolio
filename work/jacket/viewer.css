@@ -1,0 +1,15 @@
+/* Monsoon Shell viewer: shared by the homepage and the case study */
+.jacket{position:relative;overflow:hidden;border-radius:18px;height:min(82vh,780px);min-height:560px;background:radial-gradient(circle at 50% 42%,#eceae5,#cfcdc6 78%);color:#1d2329;font-family:'Instrument Sans',Arial,sans-serif}
+.jacket canvas{position:absolute;inset:0;width:100%!important;height:100%!important;cursor:grab}.jacket canvas:active{cursor:grabbing}
+.jacket-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.jacket[data-state=ready] .jacket-poster,.jacket[data-state] .jacket-go{display:none}
+.jacket button{font:600 15px/1 'Instrument Sans',Arial,sans-serif;color:#1d2329;border:0;cursor:pointer;min-height:44px}
+.jacket button:focus-visible{outline:3px solid #ee5426;outline-offset:2px}
+.jacket .jacket-go{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);background:#d7fa57;border-radius:10px;padding:0 22px;white-space:nowrap}
+.jacket .jacket-go:hover{background:#e6ff93}
+.jacket-status{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);margin:0;background:#fff;border-radius:10px;padding:11px 18px;font-size:15px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.jacket-bar{position:absolute;left:12px;right:12px;bottom:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;pointer-events:none}
+.jacket-row{display:flex;gap:2px;padding:4px;background:#fff;border-radius:12px;pointer-events:auto;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.jacket-row button{flex:none;display:flex;align-items:center;gap:8px;background:none;border-radius:9px;padding:0 14px}
+.jacket-row button[aria-pressed=true]{background:#1d2329;color:#fff}.jacket-row i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+@media(max-width:700px){.jacket{height:min(76svh,620px);min-height:500px;border-radius:14px}.jacket-row button{padding:0 11px}}

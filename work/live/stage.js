@@ -75,13 +75,13 @@ export function stage(el, { views, first, exposure = 1, fov = 30, env = {}, sun 
   const row = document.querySelector('#views'), CLOSE = ['Handle', 'Foot', 'Side', 'Tail', 'Tip', 'Mouth', 'Above'];
   const place = (name, now) => {
     current = name; el.parentElement.classList.toggle('close', CLOSE.includes(name) && !(name === 'Side' && views.Tap)); if (row) for (const b of row.children) b.setAttribute('aria-pressed', String(b.textContent === name)); const [deg, lift, t, d, small, narrow] = views[name], r = deg * Math.PI / 180, u = lift * Math.PI / 180;
-    const dist = (narrow && el.clientWidth <= 900 ? narrow : d) * Math.max(1, (small ?? 1) * .95 / cam.aspect), target = new T.Vector3(...t);
+    const dist = (narrow && el.clientWidth <= 1100 ? narrow : d) * Math.max(1, (small ?? 1) * .95 / cam.aspect), target = new T.Vector3(...t);
     const pos = new T.Vector3(Math.sin(r) * Math.cos(u), Math.sin(u), Math.cos(r) * Math.cos(u)).multiplyScalar(dist).add(target);
     if (now) { cam.position.copy(pos); orbit.target.copy(target); goal = null; } else goal = { pos, target };
   };
   const fit = () => {
     const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return;
-    gl.setSize(w, h, false); cam.aspect = w / h; const wide = w > 900;
+    gl.setSize(w, h, false); cam.aspect = w / h; const wide = w > 1100;
     cam.setViewOffset(w, h, wide ? -w * centre[0] : 0, h * (wide ? centre[1] : .08), w, h); cam.updateProjectionMatrix(); if (!touched) place(current, true);
   };
   orbit.addEventListener('start', () => { goal = null; touched = true; });

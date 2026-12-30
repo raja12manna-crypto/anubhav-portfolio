@@ -167,3 +167,7 @@ section[id],footer[id],#top{scroll-margin-top:0}
 }
 @media(max-width:400px){.mini-player.playing:not(:has([aria-expanded=true])){width:auto}.mini-player.playing:not(:has([aria-expanded=true])) :is(.music-open span:nth-child(2),.mini-time,.mini-actions button:not(.play)){display:none}.mini-player.playing:not(:has([aria-expanded=true])) .mini-actions{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.btn:hover,.project:hover,.project:hover .cover img,.shot button:hover,.principle-grid a:hover{transform:none}}
+
+/* New projects: one feature, then a grid that appears once it has cards */
+.feature-text{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:20px}.feature-text .meta{padding:0;max-width:640px}
+#new-projects .playgrid{margin-top:48px}#new-projects .playgrid:empty{display:none}

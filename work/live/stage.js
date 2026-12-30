@@ -109,7 +109,7 @@ export function mount(sel, build) {
   const el = document.querySelector(sel); if (!el) return;
   new IntersectionObserver((e, io) => {
     if (!e[0].isIntersecting) return; io.disconnect();
-    try { build(el); el.dataset.state = 'ready'; } catch (err) { console.error(err); el.dataset.state = 'failed'; el.insertAdjacentHTML('beforeend', '<p class="fail" role="status">3D could not start on this device. The pictures below show the same design.</p>'); }
+    try { build(el); el.dataset.state = 'ready'; } catch (err) { console.error(err); el.dataset.state = 'failed'; el.parentElement.classList.add('flat'); el.replaceChildren(); el.insertAdjacentHTML('beforeend', `<img class="still" src="live/${el.id}-cover.jpg" alt=""><p class="fail" role="status">This browser can’t show 3D, so here is a picture. Try another browser or device to pick it up.</p>`); }
   }, { rootMargin: '200px' }).observe(el);
 }
 export const press = (row, on) => { for (const b of row.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === on)); };

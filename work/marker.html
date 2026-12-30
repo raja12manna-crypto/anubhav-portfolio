@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A marker with no cap to lose | Anubhaveshwar Manna</title>
+<meta name="description" content="Write on a 3D whiteboard with a capless marker whose nib hides itself when you stop. Then take it apart.">
+<link rel="stylesheet" href="live/live.css">
+<style>
+:root{--bg:#8c0c10;--stage:radial-gradient(circle at 50% 40%,#a81519,#6d080b 85%);--ink:#fff;--pop:#f6c90e;--popink:#1a1b1e;--cardink:#1a1b1e;--focus:#f6c90e}
+.flip{background:#151517;color:#fff}.title{width:min(29%,400px)}.title h1{font-size:clamp(42px,4.7vw,72px)}
+#hint{position:absolute;z-index:4;left:64%;top:66%;transform:translate(-50%,-50%);margin:0;font:600 18px/1 var(--text);color:#77787a;pointer-events:none}#hint[hidden]{display:none}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,72px);margin-top:clamp(36px,5vw,64px)}.quotes blockquote{margin:0;font:600 clamp(21px,2.1vw,28px)/1.25 var(--head);letter-spacing:-.02em}.quotes cite{display:block;margin-top:14px;font:400 17px/1.4 var(--text);letter-spacing:0;opacity:.85}
+@media(max-width:900px){.title{width:auto}.stage{height:min(66vw,440px)}#hint{left:50%;top:66%;font-size:16px}.quotes{grid-template-columns:1fr}}
+</style></head><body>
+<main>
+<section class="hero"><nav class="bar" aria-label="Main"><a href="../index.html">Anubhav Manna</a><a href="../index.html#new-projects">All projects</a></nav>
+<div class="title"><h1>A marker with no cap to lose</h1><p class="big">Write something. Stop, and the nib hides itself.</p></div>
+<div class="stage" id="marker" role="img" aria-label="3D whiteboard and a yellow capless marker that writes when you draw"><p id="hint" hidden>Write here</p></div>
+<div class="panel"><div class="card"><div class="say" id="inkText">Loading the marker</div><div class="btns"><button type="button" id="tool">Flip to erase</button><button type="button" class="alt" id="clear">Clear</button><button type="button" class="alt" id="sign">Write for me</button></div><label for="apart" style="margin-top:12px">Take it apart</label><input id="apart" type="range" min="0" max="100" value="0"></div>
+<div class="stack"><div class="row" id="shells" role="group" aria-label="Body"></div><div class="row" id="inks" role="group" aria-label="Ink"></div><div class="row" id="views" role="group" aria-label="View"></div></div></div></section>
+
+<section class="flip facts"><div class="in"><dl class="meta"><div><dt>Type</dt><dd>Design innovation, group project</dd></div><div><dt>Team</dt><dd>Anwesha Roy Chowdhury, Sukhmani Kaur S. and me</dd></div><div><dt>Made</dt><dd>Published May 2024, 3D printed</dd></div><div><dt>Rebuilt in 3D</dt><dd>December 2026, AI-assisted</dd></div></dl></div></section>
+
+<section class="paper"><div class="in"><h2>Everyone we spoke to had a cap story</h2><div class="quotes"><blockquote>“I have to keep re-capping it while I am thinking because I’m scared if it dries out or the cap will roll away.”<cite>A 12-year-old with a whiteboard at home</cite></blockquote><blockquote>“I forget where I have kept the cap, sometimes I end up finding it in my kurta pocket days later.”<cite>A 60-year-old professor</cite></blockquote><blockquote>“I almost always lose the cap and frantically search for it afterwards.”<cite>A 24-year-old set designer</cite></blockquote><blockquote>“Sometimes, they misplace the cap, and occasionally, customers put the marker back without securely capping it.”<cite>A stationery retailer</cite></blockquote></div></div></section>
+
+<section class="popbg"><div class="in two"><h2>Capless markers already exist. So what is left to design?</h2><div><p class="big" style="margin-top:0">Click markers solve the cap, but the button sits on the tail. A patent for one of these valves points out that this takes away the place for an eraser.</p><p>We put the switch beside the nib, where your finger already rests. That frees the tail for a duster, so one tool writes and wipes.</p></div></div></section>
+
+<section class="flip"><div class="in two wide"><div><h2>We cut up markers to build our own</h2><p>We joined nibs into one long nib and unpicked the felt reservoir inside. The reservoir was the waste: when it dries, the whole marker goes in the bin.</p><p>So ours has a cartridge you replace, and a window that shows how much ink is left.</p></div><figure><img src="live/mk-ideas.webp" width="1100" height="864" loading="lazy" alt="Early ink sketches of the marker with nib, grip, refillable cartridge and duster labelled"><figcaption>Stage 1. The duster at the tail was there from the start.</figcaption></figure></div></section>
+
+<section class="paper"><div class="in"><h2>From drawing to something you can hold</h2><div class="two top" style="margin-top:40px"><figure><img src="live/mk-tech.webp" width="1300" height="596" loading="lazy" alt="Technical drawings with dimensions: body 12 plus 3.5, nib 2, sleeve 2, reservoir 8"><figcaption>The technical drawing. The 3D model above follows its proportions: 12 for the body and 3.5 for the tail.</figcaption></figure><figure><img src="live/mk-print.webp" width="1300" height="520" loading="lazy" alt="Yellow 3D printed parts of the marker, separate and assembled"><figcaption>The printed parts, which is why the model starts out yellow.</figcaption></figure></div></div></section>
+
+<section><div class="in"><h2>What I changed in this version</h2><table class="then"><thead><tr><th>Part</th><th>In the 2024 prototype</th><th>In this version</th></tr></thead><tbody>
+<tr><td>Nib and flap</td><td data-l="2024">A small switch opens the flap</td><td data-l="Now">One switch opens the flap, then brings the nib out</td></tr>
+<tr><td>Ink level</td><td data-l="2024">Named as a problem</td><td data-l="Now">A window along the body</td></tr>
+<tr><td>Tail</td><td data-l="2024">Duster in the first sketches, a plain cap in the print</td><td data-l="Now">Duster back, on a twist collar that releases the cartridge</td></tr></tbody></table></div></section>
+
+<section class="flip"><div class="in two top"><h2>What we still need to find out</h2><div><p style="margin-top:0">The seal is the whole product. A soft flap has to stay airtight after thousands of openings, and we haven’t tested that.</p><p>The body is also 3 cm across, thicker than most markers. The next print should be slimmer. Hiding itself when you stop is shown here as the ideal. A real one needs a spring you release, or you slide the switch.</p></div></div></section>
+
+<section class="paper facts"><div class="in"><p class="src">Sources: <a href="https://patents.google.com/patent/EP1866169B1/en">Retractable writing utensil having an airtight valve, EP1866169B1</a>, and <a href="https://www.officedepot.com/a/products/766460/EXPO-Click-Fine-Point-Dry-Erase/">Expo Click</a>, an existing capless marker. Original project: <a href="https://www.behance.net/gallery/197709345/Design-Innovation-and-Product-Development">Capless Whiteboard Marker on Behance</a>.</p><h2 style="margin-top:64px">More things you can pick up</h2><div class="more"><a href="door.html"><img src="live/door-cover.jpg" width="1200" height="900" loading="lazy" alt="">A door handle that cleans itself</a><a href="tap.html"><img src="live/tap-cover.jpg" width="1200" height="900" loading="lazy" alt="">The ₹100 tap, rethought</a><a href="https://monsoon-shell.vercel.app/"><img src="jacket-cover.jpg" loading="lazy" alt="">Monsoon Shell, a jacket sewn in 3D</a></div></div></section>
+</main>
+<script type="module" src="live/marker.js"></script>
+</body></html>

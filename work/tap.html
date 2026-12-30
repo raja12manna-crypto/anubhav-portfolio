@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ₹100 tap, rethought | Anubhaveshwar Manna</title>
+<meta name="description" content="A working 3D redesign of the cheap plastic water tap. Turn it, fill a bucket, cut it open and see ten faults answered.">
+<link rel="stylesheet" href="live/live.css">
+<style>
+:root{--bg:#fffce3;--stage:linear-gradient(#fffce3 0,#f3ecc4 78%,#e4dbab);--ink:#1d1d18;--pop:#1f5fd6;--cardink:#1d1d18}
+.faultlist{list-style:none;padding:0;margin:clamp(32px,4vw,56px) 0 0;columns:2;column-gap:clamp(32px,6vw,88px)}.faultlist li{break-inside:avoid;border-top:1px solid #1d1d1830}
+.faultlist button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:left;border:0;background:none;color:inherit;padding:18px 0;cursor:pointer}.faultlist button>b{font:700 34px/1 var(--head);letter-spacing:-.04em}.faultlist h3{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px}.faultlist button:hover h3{text-decoration-color:currentColor}.faultlist .on b{color:var(--pop)}.faultlist span span{display:block;margin-top:4px;font-size:17px;line-height:1.45}
+@media(max-width:900px){.faultlist{columns:1}}
+</style></head><body>
+<main>
+<section class="hero"><nav class="bar" aria-label="Main"><a href="../index.html">Anubhav Manna</a><a href="../index.html#new-projects">All projects</a></nav>
+<div class="title"><h1>The ₹100 tap, rethought</h1><p class="big">Turn the lever. Fill the bucket. Then cut it open and see how it’s meant to stop drips.</p></div>
+<div class="stage" id="tap" role="group" aria-label="3D model of the redesigned water tap on a tiled wall, above a blue bucket"></div>
+<div class="note" id="faultNote" role="status" hidden></div>
+<div class="panel"><div class="card"><label for="flow">Lever</label><input id="flow" type="range" min="0" max="100" value="0"><div class="say" id="flowText" role="status">Closed. No drip.</div>
+<div class="btns"><button type="button" id="turn">Open or close</button><button type="button" class="alt" id="dripBtn">Leave it dripping</button><button type="button" class="alt" id="cut" aria-pressed="false">Cut it open</button><button type="button" class="alt" id="faults" aria-pressed="false">Show the ten fixes</button></div>
+<label for="apart" style="margin-top:12px">Take it apart</label><input id="apart" type="range" min="0" max="100" value="0"></div>
+<div class="stack"><div class="row" id="skins" role="group" aria-label="Colour"></div><div class="row" id="views" role="group" aria-label="View"></div></div></div></section>
+
+<section class="facts"><div class="in"><dl class="meta"><div><dt>Type</dt><dd>Concept, solo project</dd></div><div><dt>First drawn</dt><dd>Published May 2024</dd></div><div><dt>Rebuilt in 3D</dt><dd>December 2026, AI-assisted</dd></div><div><dt>Methods</dt><dd>SCAMPER, 7 i’s, Six Thinking Hats</dd></div></dl></div></section>
+
+<section class="flip"><div class="in two"><h2>It began as number 50 on a list of things that bother me.</h2><div><p class="big" style="margin-top:0">I wrote down 50 everyday annoyances. Number 42 was the sound of dripping water. Number 50 was cheap taps that crack.</p><p>They turned out to be one problem. A ₹50–100 plastic tap breaks, drips, and gets replaced with the same tap. Nobody designs it, because everybody expects it to fail.</p></div></div></section>
+
+<section class="popbg"><div class="in"><h2>A small drip is a lot of water</h2><div class="nums"><div><b>1</b><p>drop a second, the slow leak most people learn to ignore</p></div><div><b>11,000 L</b><p>and more wasted in a year at that rate, going by the US EPA’s figure of 3,000 gallons</p></div><div><b>Washers</b><p>The EPA lists old, worn washers and gaskets as a frequent cause of leaking taps</p></div></div></div></section>
+
+<section><div class="in two wide"><div><h2>My first answer was wrong</h2><p>I combined the best ideas into one neat stick of a tap. Then I listed everything wrong with it: too small for a hand, hard to replace, impossible for a normal person to repair.</p><p>I numbered ten of those faults. They became the brief.</p></div><figure><img src="live/tap-draft.webp" width="1200" height="562" loading="lazy" alt="Pencil sketch of the first tap draft, a straight tube with a small collar valve"><figcaption>The first draft, before I took it apart on paper.</figcaption></figure></div></section>
+
+<section style="padding-top:0"><div class="in"><h2>Ten faults, ten answers</h2><p>Choose one to see it on the model.</p><ol class="faultlist" id="faultList"></ol></div></section>
+
+<section class="paper"><div class="in two"><figure><img src="live/tap-sketch.webp" width="1400" height="762" loading="lazy" alt="Pencil sketch of the final tap with a sloping body, broad lever, collar and steel clamp"><figcaption>The drawing the 3D model is built from. The circled numbers are the faults each part answers.</figcaption></figure><div><h2>One body, one lever, one clamp</h2><p>Round where it meets the pipe, broad and flat where the water leaves. The lever is the only separate moving part you touch.</p><p>The soft collar and clamp mean no thread to strip and no plumber to call. If it ever fails, you loosen one screw.</p></div></div></section>
+
+<section><div class="in"><h2>What I changed when I built it in 3D</h2><table class="then"><thead><tr><th>Part</th><th>In the 2024 drawing</th><th>In this version</th></tr></thead><tbody>
+<tr><td>Valve</td><td data-l="2024">The standard tap mechanism</td><td data-l="Now">Quarter-turn ceramic discs, so there is no rubber washer to wear out</td></tr>
+<tr><td>Body</td><td data-l="2024">Silicone mixed with PVC and rubber</td><td data-l="Now">A rigid core with a soft skin. A fully soft body would swell under pressure</td></tr>
+<tr><td>Lever</td><td data-l="2024">Narrow L-shaped handle</td><td data-l="Now">A broad paddle you can push with a wrist or elbow</td></tr>
+<tr><td>Price</td><td data-l="2024">Match a ₹50–100 tap</td><td data-l="Now">Still the goal, not yet proven. Ceramic discs cost more than a washer</td></tr></tbody></table></div></section>
+
+<section class="paper"><div class="in"><h2>How many ways can you change a tap?</h2><p>SCAMPER pushed me past the obvious. Some were jokes, like a gold tap. Others, like the sliding opener and the press button, asked the useful question: how little effort should it take?</p><figure style="margin-top:40px"><img src="live/tap-adapt.webp" width="1400" height="771" loading="lazy" alt="Eight pencil variations of a tap, including a sliding opener, a press button and an adjustable mouth"></figure></div></section>
+
+<section class="flip"><div class="in two top"><h2>What this doesn’t prove yet</h2><div><p style="margin-top:0">This is a working 3D concept, not a tested product. The water is animated, not simulated.</p><p>Next I’d print the body, clamp it to a real pipe and raise the pressure until it slips. After that comes a cost check on the ceramic valve, and drinking-water approval for the soft skin.</p></div></div></section>
+
+<section class="facts"><div class="in"><p class="src">Sources: <a href="https://www.epa.gov/watersense/fixaleak/">US EPA WaterSense, Fix a Leak Week</a>. Original project: <a href="https://www.behance.net/gallery/199098229/Product-Design-Plastic-Tap-SCAMPER-Method">Plastic Tap on Behance</a>.</p><h2 style="margin-top:64px">More things you can pick up</h2><div class="more"><a href="door.html"><img src="live/door-cover.jpg" width="1200" height="900" loading="lazy" alt="">A door handle that cleans itself</a><a href="marker.html"><img src="live/marker-cover.jpg" width="1200" height="900" loading="lazy" alt="">A marker with no cap to lose</a><a href="https://monsoon-shell.vercel.app/"><img src="jacket-cover.jpg" loading="lazy" alt="">Monsoon Shell, a jacket sewn in 3D</a></div></div></section>
+</main>
+<script>document.getElementById('faultList').innerHTML=[['Too small for a hand','A broad lever for a palm or wrist'],['Hard to replace','A soft collar slides over the pipe'],['The valve may not work properly','Ceramic discs instead of a washer'],['Doesn’t suit every bathroom','One quiet form, four colours'],['Nobody can repair it themselves','One clamp, one screwdriver'],['No axle, no control','A quarter turn, trickle to full'],['It has to survive years of water','Rigid core, softer skin'],['Hard to open and close','Forward is off, sideways is on'],['Pressure can push it off the pipe','The clamp grips a ribbed collar'],['Rough, splashing water','A plate lays the flow flat']].map(([q,a],i)=>`<li><button type="button"><b>${i+1}</b><span><h3>${q}</h3><span>${a}</span></span></button></li>`).join('')</script>
+<script type="module" src="live/tap.js"></script>
+</body></html>

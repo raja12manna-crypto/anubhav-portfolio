@@ -53,5 +53,5 @@ figure{margin:0}figure img{width:100%;border-radius:4px}figcaption{margin-top:12
 }
 @media(max-width:700px) and (max-height:700px){.title p{display:none}}
 /* phone on its side: model left, controls right */
-@media(max-width:1100px) and (max-height:540px) and (orientation:landscape){.hero>.bar,.hero>.title,.hero>.panel{grid-column:2}.hero{grid-template:auto auto 1fr/52% 48%;min-height:340px}.stage{grid-area:1/1/4/2}.note{grid-area:1/1/4/2}.bar{grid-area:1/2;padding:8px 20px 0 12px}.title{grid-area:2/2;padding:4px 20px 0 12px}.title h1{font-size:26px!important}.title p,.meter,.meter+span{display:none}.panel{grid-area:3/2;align-self:end;width:auto;margin:8px 20px 10px 12px;justify-self:stretch}}
+@media(max-width:1100px) and (max-height:540px) and (orientation:landscape){.pane>.say{min-height:0}.pane{padding-block:6px 8px}.title h1{font-size:23px!important}.hero>.bar,.hero>.title,.hero>.panel{grid-column:2}.hero{grid-template:auto auto 1fr/52% 48%;min-height:340px}.stage{grid-area:1/1/4/2}.note{grid-area:1/1/4/2}.bar{grid-area:1/2;padding:8px 20px 0 12px}.title{grid-area:2/2;padding:4px 20px 0 12px}.title h1{font-size:26px!important}.title p,.meter,.meter+span{display:none}.panel{grid-area:3/2;align-self:end;width:auto;margin:8px 20px 10px 12px;justify-self:stretch}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

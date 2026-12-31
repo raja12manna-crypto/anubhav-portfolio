@@ -11,7 +11,7 @@ img{max-width:100%;height:auto;display:block}a{color:inherit;text-underline-offs
 h1,h2{font-family:var(--head);font-weight:700;letter-spacing:-.03em;text-wrap:balance;margin:0}h1{font-size:clamp(44px,8vw,112px);line-height:.94}h2{font-size:clamp(32px,4.6vw,60px);line-height:1.04}
 p{max-width:60ch;margin:18px 0 0;text-wrap:pretty}.lead{font-size:clamp(20px,2vw,26px);line-height:1.4}
 .in{max-width:1180px;margin:0 auto}section{padding:clamp(64px,9vw,130px) var(--gut)}
-header{display:flex;justify-content:space-between;gap:20px;padding:26px var(--gut);font-weight:600}header a{text-decoration:none}header a:hover{text-decoration:underline}
+header{display:flex;justify-content:space-between;gap:20px;padding:26px var(--gut);font-weight:600}header{align-items:center}header nav{display:flex;gap:24px}header nav a{display:flex;align-items:center;min-height:44px}header a{text-decoration:none}header a:hover{text-decoration:underline}
 .hero{padding-top:clamp(24px,4vw,56px);text-align:center}.hero p{margin-inline:auto}
 .ifp{width:min(100%,820px);height:auto;display:block;margin:0 auto;overflow:visible}.ifp text{font:600 22px var(--text);fill:#fff;text-anchor:middle}
 .pull{margin:26px 0 clamp(40px,6vw,80px)}.pull label{display:block;font-weight:600}.pull input{width:min(320px,80vw);height:38px;accent-color:var(--y);cursor:pointer}
@@ -30,8 +30,9 @@ header{display:flex;justify-content:space-between;gap:20px;padding:26px var(--gu
 .quote{text-align:center}.quote q{display:block;font:700 clamp(32px,5.6vw,76px)/1.02 var(--head);letter-spacing:-.03em;color:var(--y);quotes:"“" "”";text-wrap:balance}.quote p{margin-inline:auto}
 .btn{display:inline-block;background:var(--y);color:var(--p);font-weight:700;text-decoration:none;padding:14px 22px;border-radius:8px;margin-top:28px}.btn:hover{background:#fff}
 @media(max-width:760px){.two{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.sw{grid-template-columns:repeat(3,1fr)}.vers{grid-template-columns:1fr}.means{grid-template-columns:1fr;max-width:330px;margin-inline:auto}.means div{margin:-5% 0}.means b{font-size:40px}.means span{font-size:16px}}
-</style></head><body>
-<header><a href="../index.html#lights-off">Back to portfolio</a><a href="https://ifp.world" target="_blank" rel="noopener">Visit ifp.world</a></header>
+</style><link rel="stylesheet" href="nav.css">
+</head><body>
+<header><a class="back" data-back href="../index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg>Back</a><nav aria-label="Main"><a href="../index.html">Home</a><a href="../index.html#work">All projects</a></nav></header>
 <main>
 <section class="hero"><div class="in"><svg class="ifp ifp-live" viewBox="0 0 720 270" role="img" aria-label="IFP logo: three overlapping circles in yellow, red and cyan holding the letters I, F and P"></svg>
 <div class="pull"><label for="ifpPull">Pull the circles apart</label><input id="ifpPull" type="range" min="0" max="100" value="0"></div>
@@ -51,10 +52,12 @@ header{display:flex;justify-content:space-between;gap:20px;padding:26px var(--gu
 
 <section class="full"><img src="../maker/ifp-vivo.webp" width="984" height="552" alt="City Xcapes Delhi title card with the vivo and IFP logos side by side over night traffic"></section>
 
-<section class="quote"><div class="in"><q>came up with a logo that speaks who we are</q><p>That is how IFP described it in their own post. Their website still carries the logo today.</p><a class="btn" href="https://www.instagram.com/p/CeWHZMKhBmQ/" target="_blank" rel="noopener">Read IFP’s post</a></div></section>
+<section class="quote"><div class="in"><q>came up with a logo that speaks who we are</q><p>That is how IFP described it in their own post. Their website still carries the logo today.</p><a class="btn" href="https://www.instagram.com/p/CeWHZMKhBmQ/" target="_blank" rel="noopener">Read IFP’s post</a> <a class="btn" style="background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff" href="https://ifp.world" target="_blank" rel="noopener">Visit ifp.world</a></div></section>
 
 <section class="yellow"><div class="in two"><h2>What I took into product design</h2><div><p class="lead" style="margin-top:0">A good system states its rules quietly. Three circles drawn for Season XII are still in use as the festival reaches Season 16.</p><p><a href="anarix.html"><b>See how that shows up in Anarix</b></a></p></div></div></section>
+<section style="padding-block:clamp(40px,6vw,80px)"><div class="in"><nav class="pager" aria-label="More projects"><div class="steps"><a href="oliv.html" rel="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg><span>Previous project<b>Oliv Coach</b></span></a><a href="colorblind.html" rel="next"><span>Next project<b>Color blind, not blind</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></div><div class="places"><a href="../index.html">Home</a><a href="../index.html#work">All work</a><a href="../index.html#new-projects">New projects</a><a href="../visual-work.html">Visual work</a><a href="../index.html#journey">About me</a><a href="#" data-top>Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg></a></div></nav></div></section>
 </main>
 <script src="../ifp-logo.js"></script><script>
 document.getElementById('sw').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const m=document.getElementById('swMsg');try{await navigator.clipboard.writeText('#'+b.textContent);m.textContent='Copied #'+b.textContent}catch{m.textContent='#'+b.textContent}};
-</script></body></html>
+</script><script src="nav.js"></script>
+</body></html>

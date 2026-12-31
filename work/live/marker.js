@@ -5,7 +5,7 @@ const SHELL = { print: ['Prototype yellow', 0xf6c90e], smoke: ['Clear', 0xdfe6ea
 
 mount('#marker', el => {
   const S = stage(el, { first: 'Board', exposure: .95, fov: 30, min: 1.4, max: 14, centre: [.17, .02], shadow: 4, sun: [-3.2, 4.5, 6], sunPower: 2, env: { sky: 0x8d8a8a, ground: 0x2a1414 },
-    views: { Board: [0, 0, [0, -.2, 0], 11.2, 1.3, 8.3], Marker: [-24, 16, [0, -.05, 1.1], 6, 1.25], Tip: [-58, 12, [-1.25, 0, 1.1], 2.3, .8], Tail: [52, 14, [1.3, 0, 1.1], 2.6, .8], Apart: [-12, 26, [.1, 0, 1.1], 8, 1.35] } });
+    low: 0, views: { Board: [0, 0, [0, -.2, 0], 11.2, 1.6, 8.3], Marker: [-24, 16, [0, -.05, 1.1], 6, 1.25], Tip: [-58, 12, [-1.25, 0, 1.1], 2.3, .8], Tail: [52, 14, [1.3, 0, 1.1], 2.6, .8], Apart: [-12, 26, [.1, 0, 1.1], 8, 1.35] } });
   const { scene } = S, phys = o => new T.MeshPhysicalMaterial(o);
 
   /* whiteboard you can write on */

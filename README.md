@@ -21,3 +21,7 @@ The homepage has a **New projects** section (`id="new-projects"` in `index.html`
 The grid stays hidden until it has a card. Pushing to `main` publishes the site.
 
 Monsoon Shell also runs as its own Vercel site, https://monsoon-shell.vercel.app/, built from the `work/` folder of this repo (`work/vercel.json` opens `jacket.html` at `/`). The homepage links there. It updates on every push to `main`.
+
+## Back, next and top links
+
+`work/nav.css` and `work/nav.js` add the Back button, breadcrumb, previous/next links and the floating top/end buttons. A new project page needs both files, a `data-back` link at the top and a `.pager` block at the bottom (copy one from `work/tap.html`). Then point the pages before and after it to the new page.

@@ -171,3 +171,11 @@ section[id],footer[id],#top{scroll-margin-top:0}
 /* New projects: one feature, then a grid that appears once it has cards */
 .feature-text{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:20px}.feature-text .meta{padding:0;max-width:640px}
 #new-projects .playgrid{margin-top:48px}#new-projects .playgrid:empty{display:none}
+
+@media(min-width:701px) and (max-width:1000px){.playgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 22px}}
+/* Comfortable tap targets and a full site menu in the footer */
+.top .nav a,.top .brand,.textlink,.footer .links a:not(.btn),.quicklinks a{display:inline-flex;align-items:center;min-height:44px}
+.places-foot{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:28px;font-weight:600}.places-foot a{display:flex;align-items:center;min-height:48px;text-decoration:none}.places-foot a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot-tools button,.foot-tools a,.foot-tools summary,.footer .am-contact{min-height:44px;display:inline-flex;align-items:center}.foot-tools summary{display:flex}.ref a{margin-right:16px}
+#systems input[type=checkbox]{width:24px;height:24px}
+@media(max-width:700px){#contact{padding-bottom:104px}}

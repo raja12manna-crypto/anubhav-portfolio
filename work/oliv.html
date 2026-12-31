@@ -18,11 +18,12 @@
   .shot{margin-top:40px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px -40px rgba(80,70,180,.6)}
   .shot img{display:block;width:100%;height:auto}
   .states{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:30px}
-  .states a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-size:13.5px;transition:border-color .25s,background .25s}
+  .states a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-size:15px;transition:border-color .25s,background .25s}
   .states a:hover{border-color:var(--accent);background:rgba(109,92,255,.1)}
-  .states a small{font-family:var(--mono);font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:var(--mute)}
+  .states a small{font-family:var(--mono);font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:var(--mute)}
   .states a.hard small{color:#ffb600}
 </style>
+<link rel="stylesheet" href="nav.css">
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -30,6 +31,7 @@
   <a class="brand" href="../" aria-label="Anubhav Manna, home">anubhav<i>✳</i></a>
   <div class="cs-links"><a href="../#work">Work</a><a href="../visual-work.html">Visual</a><a class="about" href="../#journey">About</a><a href="../Anubhaveshwar_Manna_CV.pdf">Résumé</a><a class="cta" href="oliv-prototype/#part-a">Open prototype →</a></div>
 </nav>
+<div class="cs-trail"><nav class="trail" aria-label="You are here"><a class="back" data-back href="../index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg>Back</a><ol><li><a href="../index.html">Home</a></li><li><a href="../index.html#work">Work</a></li><li aria-current="page">Oliv Coach</li></ol></nav></div>
 
 <main>
 <header class="hero">
@@ -114,15 +116,14 @@
       <a class="btn btn-primary" href="mailto:raja12manna@gmail.com?subject=About%20the%20Oliv%20Coach%20case%20study">raja12manna@gmail.com →</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/anubhav-manna-069419177" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <div class="next rv">
-      <a href="anarix.html"><span>Previous case study</span><b>Designing a product that AI runs</b></a>
-      <a href="https://raja12manna-crypto.github.io/missionassurance/case-study.html"><span>Next case study</span><b>Mission Assurance — AI copilot for drone missions</b></a>
-    </div>
+    <p class="body rv" style="margin:28px auto 0">Related: <a href="https://raja12manna-crypto.github.io/missionassurance/case-study.html">Mission Assurance, AI copilot for drone missions</a></p>
   </div>
 </section>
+<div class="cs-pager"><nav class="pager" aria-label="More projects"><div class="steps"><a href="anarix.html" rel="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg><span>Previous project<b>Anarix.ai</b></span></a><a href="ifp.html" rel="next"><span>Next project<b>IFP logo</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></div><div class="places"><a href="../index.html">Home</a><a href="../index.html#work">All work</a><a href="../index.html#new-projects">New projects</a><a href="../visual-work.html">Visual work</a><a href="../index.html#journey">About me</a><a href="#" data-top>Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg></a></div></nav></div>
 </main>
 
 <footer><span>© 2026 Anubhaveshwar Manna</span><a href="../">Back to portfolio ↑</a></footer>
 <script src="case.js"></script>
+<script src="nav.js"></script>
 </body>
 </html>

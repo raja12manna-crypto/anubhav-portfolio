@@ -58,7 +58,7 @@ export function rod(r, h, b = .01, seg = 48) {
 }
 export const mesh = (g, m, parent, { cast = true, receive = true, at } = {}) => { const o = new T.Mesh(g, m); o.castShadow = cast; o.receiveShadow = receive; if (at) o.position.set(...at); parent?.add(o); return o; };
 
-export function stage(el, { views, first, exposure = 1, fov = 30, env = {}, sun = [-3, 5, 4], sunPower = 2.2, shadow = 3, min = 1, max = 14, centre = [0, 0] }) {
+export function stage(el, { views, first, exposure = 1, fov = 30, env = {}, sun = [-3, 5, 4], sunPower = 2.2, shadow = 3, min = 1, max = 14, centre = [0, 0], low = .08 }) {
   const gl = new T.WebGLRenderer({ antialias: true, alpha: true });
   gl.setPixelRatio(Math.min(devicePixelRatio, 2)); gl.toneMapping = T.ACESFilmicToneMapping; gl.toneMappingExposure = exposure;
   gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap; gl.localClippingEnabled = true;
@@ -82,7 +82,7 @@ export function stage(el, { views, first, exposure = 1, fov = 30, env = {}, sun 
   const fit = () => {
     const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return;
     gl.setSize(w, h, false); cam.aspect = w / h; const wide = w > 1100;
-    cam.setViewOffset(w, h, wide ? -w * centre[0] : 0, h * (wide ? centre[1] : .08), w, h); cam.updateProjectionMatrix(); if (!touched) place(current, true);
+    cam.setViewOffset(w, h, wide ? -w * centre[0] : 0, h * (wide ? centre[1] : low), w, h); cam.updateProjectionMatrix(); if (!touched) place(current, true);
   };
   orbit.addEventListener('start', () => { goal = null; touched = true; });
   new ResizeObserver(fit).observe(el); fit();
